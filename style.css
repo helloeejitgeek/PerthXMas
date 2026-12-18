@@ -1,0 +1,23 @@
+body{
+	background-color:powderblue;
+	background-image:url("winterbg.jpg");
+	font-family:Arial;
+	text-align:left;
+}
+
+h1, h3{
+	background-color:crimson;
+	color:white;
+}
+
+a{
+	font-size:18px;
+	color:crimson;
+}
+
+a:hover{
+	color:white;
+	background-color:mediumturquoise;
+}
+
+
